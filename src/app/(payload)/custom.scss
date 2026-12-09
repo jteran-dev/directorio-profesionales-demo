@@ -1,0 +1,48 @@
+// Colores de muac en el panel (simple: botones, menú lateral e inicio de sesión).
+// Solo en el tema claro; el tema oscuro queda como el de Payload.
+:root {
+  --muac-azul: #3e64f0;
+  --muac-azul-oscuro: #2f55e0;
+  --muac-amarillo: #fff083;
+  --muac-amarillo-suave: #fffbe3;
+  --muac-negro: #222222;
+}
+
+html[data-theme='light'] {
+  // Botones principales: Guardar, Crear nuevo, Iniciar sesión
+  .btn--style-primary:not(.btn--disabled) {
+    --bg-color: var(--muac-azul);
+    --hover-bg: var(--muac-azul-oscuro);
+    --color: #ffffff;
+    --hover-color: #ffffff;
+  }
+
+  // Menú lateral en amarillo suave, con la sección abierta marcada en azul
+  .nav {
+    background-color: var(--muac-amarillo-suave);
+    border-right-color: rgba(34, 34, 34, 0.12);
+  }
+
+  .nav__link.active,
+  .nav__link:has(.nav__link-indicator) {
+    color: var(--muac-azul);
+  }
+
+  .nav__link-indicator {
+    background: var(--muac-azul);
+  }
+
+  .nav-group__toggle {
+    color: rgba(34, 34, 34, 0.55);
+  }
+
+  // Inicio de sesión sobre el amarillo de la marca
+  .template-minimal {
+    background-color: var(--muac-amarillo);
+  }
+
+  // Casillas y enlaces
+  input[type='checkbox']:checked {
+    accent-color: var(--muac-azul);
+  }
+}

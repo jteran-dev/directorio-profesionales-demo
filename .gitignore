@@ -1,0 +1,17 @@
+build
+dist / media
+node_modules
+.DS_Store
+.env
+.next
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+
+# Payload default media upload directory
+public/media/
+
+# Adjuntos privados de postulaciones (datos personales)
+/private/
+
+
